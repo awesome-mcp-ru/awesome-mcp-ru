@@ -1,0 +1,68 @@
+id: linnex-mcp
+name:
+  ru: Linnex MCP
+  en: Linnex MCP
+description:
+  ru: Поиск по документам и памяти проекта, задачи и остатки товаров. Список инструментов открыт. Для работы с данными нужны OAuth и права пользователя в компании.
+  en: Search documents and project memory, check tasks and stock levels. Tool discovery is public. Workspace data requires OAuth and user permissions.
+category: crm-saas
+endpoint:
+  url: https://linnex.io/mcp
+  transport: streamable-http
+  auth: oauth
+maintainer:
+  name: ООО «ЛАЙНЕКС»
+  url: https://linnex.io/documentation/mcp/
+  contact: info@linnex.io
+verification:
+  ogrn:
+    value: "1267700280132"
+  github: zamb124/linnex-plugins
+tools:
+  - calendar_list
+  - documents_catalog_rag_status
+  - documents_find
+  - documents_list_catalog
+  - flows_inspect
+  - flows_list
+  - geo_route
+  - geo_suggest
+  - linnex_help
+  - mail_get_message
+  - mail_get_thread
+  - mail_list_bindings
+  - mail_list_messages
+  - mail_search_messages
+  - networkle_memory_catalog
+  - networkle_memory_read
+  - networkle_memory_recall
+  - networkle_search_entities
+  - rag_search
+  - shop_offers
+  - shop_store
+  - stock_availability
+  - stock_warehouses
+  - sync_list_channels
+  - sync_list_messages
+  - sync_list_thread_messages
+  - sync_list_threads
+  - wiki_get_markdown
+  - wiki_get_page
+  - wiki_list_tree
+  - wiki_search
+  - worktracker_get
+  - worktracker_list
+tools_count: 33
+tools_lang: [en, ru]
+hosting:
+  country: RU
+  # https://linnex.io/policy
+  fz152_pii_processing: declared
+license:
+  spdx: null
+pricing:
+  model: freemium
+  ru_payment_methods: [card]
+example_use:
+  ru: Найди пункт договора о сроках оплаты и сравни его с решением из памяти проекта. Покажи оба источника.
+  en: Find the payment deadline in the contract and compare it with the decision in project memory. Cite both sources.
